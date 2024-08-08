@@ -1,6 +1,6 @@
 # Click Track Fun in 6/8
 
-**Short**: if you're playing a 6/8 song that counts 150 eighth notes per minute (a.k.a. "counting it in six") and you want to count it in two, you'll have to set your metronome to 50 beats per minute (bpm), but many solid musicians will instinctively set it to 75bpm. Here's why.
+**Short**: if you're playing a 6/8 song that counts 150 eighth notes per minute (a.k.a. "counting it in six") and you want to count it in two, you'll have to set your metronome to 50 beats per minute (bpm), but many solid musicians will instinctively set it to 75bpm. Here's why [1/3 tempo counts in 2]() and [why that seems so counter-intuitive](https://github.com/bradobro/making-music/wiki/clicktrack%E2%80%90fun%E2%80%906%E2%80%908#why-does-this-sound-wrong).
 
 ## The Joy of Clicks
 
