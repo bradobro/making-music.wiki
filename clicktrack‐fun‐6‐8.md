@@ -63,6 +63,10 @@ I had to try this out with real music before I believed it, and whoever made the
 
 I only have guesses.
 
-1. **Because it works in 2/2**: for me at least, my first introduction to counting at a slower speed than the beats was when with cut time. I remember my band director putting a piece of music in front of us with the time signature c
+1. **Because it works in 2/2**: for me at least, my first introduction to counting at a slower speed than the beats was when with cut time. I remember my band director putting a piece of music in front of us with the time signature "C with a slash through it." He explained it, and I thought it was the dumbest thing because rhythmic subdivision was already troublesome for me so why would I want to divide by two and multiply by two. It wasn't until much later, playing some folk music, that I caught on that "that's how the song feels." And the thing is, if you have some music in 4/4, want to play it fast and count only 2 beats per measure, cutting the BPM in half works great (because 4 / 2 = 2), and so something in our brains says it should hold true for 6/8.
+
+2. **Because fancy clickers do the math for us**: I've seen a few drum machines and click track generators that, in trying to help out, get the math wrong, and, on a 6/8 setting, will display half the BPM when counting in two, maybe because of the implementer's inverting the math, maybe accidentally or maybe because they got tired of the support calls and just gave up, or maybe because there are complicated settings. For instance, if you ask an iPad metronome to count our 90 eighths/minute 6/8 in quarter notes, it will correctly spit out 45 BPM clicks. The problem is, to count in two, we want to count *dotted quarter notes*, but that can be hard to remember when the tempo's wrong and the band's staring at you while you fiddle.
+
+3. **Because it's SLOW**: A 150 BPM 6/8 counts in 2 at 50 BPM. That's **SLOW**, *Largo* to be exact, a speed we reserve for slow marches and dirges. But if you think about it, we're counting 1/3 time because we don't want to tap our feet so fast, we want to play the beats but *feel* the sway of the lilt, and the lilt can be slow. Take that in-two count up to 80 or 100 BPM and you get fast Irish dancing--240 to 300 steps per minute, way to fast for swaying.
 
 
